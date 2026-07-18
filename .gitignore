@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# --- Виртуальные окружения ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Модели (большие бинарники, качаются отдельно) ---
+models/*.onnx
+*.onnx
+*.pth
+*.pt
+*.dfm
+~/.insightface/
+
+# --- Выходные данные программы ---
+shots/
+output/
+*.mp4
+*.avi
+*.mov
+
+# --- Пользовательские фото/видео (могут быть личными) ---
+assets/source_photo/
+assets/**/*.jpg
+assets/**/*.jpeg
+assets/**/*.png
+assets/**/*.webp
+
+# --- ОС / редакторы ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+
+# --- Прочее ---
+.env

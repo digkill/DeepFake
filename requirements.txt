@@ -1,0 +1,14 @@
+# Realtime face swap stack
+insightface==0.7.3
+onnxruntime==1.19.2          # на Apple Silicon можно заменить на onnxruntime-silicon
+opencv-python==4.10.0.84
+numpy<2.0
+Pillow==10.4.0
+
+# Опционально: анализ/верификация лиц (эмоции, возраст, "похожесть")
+deepface==0.0.93
+tf-keras==2.17.0
+
+# Опционально: улучшение лица после подмены (апскейл/реставрация).
+# Модель GFPGANv1.4.onnx или codeformer.onnx подключается через --enhancer.
+# Отдельного pip-пакета не требуется — работает через onnxruntime.
