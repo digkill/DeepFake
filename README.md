@@ -1,4 +1,4 @@
-# Realtime Face Swap (InsightFace + DeepFace)
+# Realtime Face Swap (Insigvenv\Scripts\activate.bathtFace + DeepFace)
 
 Подмена лица с веб-камеры в реальном времени по загруженным фотографиям.
 

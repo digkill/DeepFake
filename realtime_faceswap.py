@@ -23,6 +23,18 @@ import time
 import cv2
 import numpy as np
 
+# Windows: onnxruntime-gpu ищет cuDNN/cuBLAS DLL через PATH — добавляем
+# каталоги из pip-пакетов nvidia-* до первого импорта onnxruntime.
+if sys.platform == "win32":
+    _sp = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                       ".venv", "Lib", "site-packages", "nvidia")
+    if os.path.isdir(_sp):
+        for _d in os.listdir(_sp):
+            _bin = os.path.join(_sp, _d, "bin")
+            if os.path.isdir(_bin):
+                os.add_dll_directory(_bin)
+                os.environ["PATH"] = _bin + os.pathsep + os.environ.get("PATH", "")
+
 # insightface шумит в stderr при старте — оставляем как есть, это не ошибки.
 import insightface
 from insightface.app import FaceAnalysis
